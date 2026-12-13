@@ -49,6 +49,7 @@ export default function OrderStepper({ currentStatus }) {
                     : 'text-[#6B5B53]'
                 }`}
               >
+                <span className="sm:hidden">{idx + 1}. </span>
                 {stage}
               </span>
             </div>

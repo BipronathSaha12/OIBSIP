@@ -117,18 +117,18 @@ export default function HomePage() {
     <div className={`floral-pattern-bg ${itemCount > 0 ? 'pb-28' : 'pb-12'}`}>
       {/* Hero Section */}
       <section className="relative overflow-hidden border-b border-[#EADCD0]">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 sm:py-14">
-          <div className="ornate-card rounded-3xl p-6 sm:p-10 lg:p-12 relative overflow-hidden">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-14">
+          <div className="ornate-card rounded-3xl p-5 sm:p-10 lg:p-12 relative overflow-hidden">
             <FloralCorner className="absolute top-0 right-0 rotate-90" />
             <FloralCorner className="absolute bottom-0 left-0 -rotate-90" />
 
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center relative z-10">
               <div className="lg:col-span-7 space-y-5">
-                <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#FEE2E2] text-[#B91C1C] text-xs font-bold tracking-wide uppercase">
-                  <Sparkles className="w-3.5 h-3.5" />
+                <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#FEE2E2] text-[#B91C1C] text-[11px] sm:text-xs font-bold tracking-wide uppercase">
+                  <Sparkles className="w-3.5 h-3.5 shrink-0" />
                   2X Toppings · Kolkata&apos;s Favorite Late-Night Eatery
                 </div>
-                <h1 className="font-display text-4xl sm:text-5xl lg:text-6xl font-extrabold text-[#1F1715] leading-[1.1]">
+                <h1 className="font-display text-3xl sm:text-5xl lg:text-6xl font-extrabold text-[#1F1715] leading-[1.1]">
                   {STORE_INFO.name}
                 </h1>
                 <p className="text-base sm:text-lg text-[#6B5B53] max-w-2xl leading-relaxed">
@@ -150,10 +150,10 @@ export default function HomePage() {
                   ))}
                 </div>
 
-                <div className="pt-2 flex flex-wrap gap-3">
+                <div className="pt-2 flex flex-col sm:flex-row flex-wrap gap-3">
                   <Link
                     to="/build"
-                    className="inline-flex items-center gap-2 px-6 py-3.5 rounded-xl bg-[#B91C1C] hover:bg-[#991B1B] text-white font-semibold shadow-md transition-all"
+                    className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-xl bg-[#B91C1C] hover:bg-[#991B1B] text-white font-semibold shadow-md transition-all"
                   >
                     Craft Your 4-Step Pizza
                     <ArrowRight className="w-4 h-4" />
@@ -161,7 +161,7 @@ export default function HomePage() {
                   <button
                     type="button"
                     onClick={() => navigate('/checkout')}
-                    className="inline-flex items-center gap-2 px-6 py-3.5 rounded-xl bg-white hover:bg-[#FAF1E6] text-[#1F1715] border border-[#EADCD0] font-semibold transition-all"
+                    className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-xl bg-white hover:bg-[#FAF1E6] text-[#1F1715] border border-[#EADCD0] font-semibold transition-all"
                   >
                     <ShoppingBag className="w-4 h-4 text-[#B91C1C]" />
                     View Cart ({itemCount})

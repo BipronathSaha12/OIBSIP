@@ -264,7 +264,7 @@ export default function CheckoutPage() {
 
         {pendingCheckout ? (
           <div className="ornate-card rounded-3xl p-6 sm:p-8 max-w-xl mx-auto space-y-5">
-            <div className="flex items-center justify-between gap-3 border-b border-[#EADCD0] pb-4">
+            <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 border-b border-[#EADCD0] pb-4">
               <div className="flex items-center gap-3">
                 <img
                   src="/logo.jpg"
@@ -307,7 +307,7 @@ export default function CheckoutPage() {
               <label className="block text-xs font-semibold uppercase tracking-wider text-[#6B5B53]">
                 Choose Simulated Test Method
               </label>
-              <div className="grid grid-cols-3 gap-2">
+              <div className="grid grid-cols-1 sm:grid-cols-3 gap-2">
                 {[
                   { id: 'upi', label: 'Test UPI (success@razorpay)' },
                   { id: 'card', label: 'Test Visa Card (4111 •••• 1111)' },

@@ -50,11 +50,11 @@ function ReceiptModal({ order, onClose }) {
                 {order.kitchenToken}
               </p>
             </div>
-            <div className="text-right">
+            <div className="min-w-0 sm:text-right">
               <p className="text-[11px] uppercase font-bold text-[#6B5B53]">
                 Receipt #
               </p>
-              <p className="font-mono text-xs font-bold text-[#1F1715]">
+              <p className="font-mono text-xs font-bold text-[#1F1715] break-all">
                 {order.receiptNumber}
               </p>
               <p className="text-[11px] text-[#15803D] font-semibold mt-0.5">
