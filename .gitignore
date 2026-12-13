@@ -1,0 +1,21 @@
+# Dependencies & Build Artifacts
+**/node_modules/
+**/dist/
+**/build/
+**/.vite/
+
+# Environment Secrets (Never commit real credentials)
+**/.env
+**/.env.local
+**/.env.*.local
+!**/.env.example
+
+# Embedded Local Database & Logs
+**/.mongo-data/
+**/.mongo-data-test/
+**/*.log
+npm-debug.log*
+
+# OS / Editor Files
+.DS_Store
+Thumbs.db
